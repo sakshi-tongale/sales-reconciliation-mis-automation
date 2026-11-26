@@ -1,0 +1,509 @@
+order_id,order_date,customer,region,product,quantity,unit_price,amount,status,salesperson
+ORD0001,2026-10-28,BlueWave Logistics,West,Keyboard,5,1484.22,7421.1,Delivered,Manish
+ORD0002,2026-10-08,Vertex Telecom,East,Laptop,17,53430.84,908324.28,Delivered,Kiran
+ORD0003,2026-09-19,Orion Pharma,West,Laptop,18,54584.86,982527.48,Processing,Manish
+ORD0004,2026-10-29,Pioneer Textiles,North,Router,2,4714.31,9428.62,Delivered,Divya
+ORD0005,2026-06-17,Pioneer Textiles,North,Monitor,18,11541.35,207744.3,Delivered,Manish
+ORD0006,2026-10-20,Harbor Energy,West,Printer,7,8885.16,62196.12,Processing,Kiran
+ORD0007,2026-06-14,Nimbus Cloud,East,Router,18,4467.42,80413.56,Delivered,Sameer
+ORD0008,2026-07-20,BlueWave Logistics,South,Monitor,6,12238.79,73432.74,Processing,Divya
+ORD0009,2026-10-15,BlueWave Logistics,East,Keyboard,15,1468.19,22022.85,Delivered,Sameer
+ORD0010,2026-10-13,Pioneer Textiles,South,Monitor,16,11906.04,190496.64,Delivered,Tanvi
+ORD0011,2026-04-02,BlueWave Logistics,West,Keyboard,20,1499.5,29990.0,Delivered,Divya
+ORD0012,2026-06-16,Lotus Hospitality,East,Headset,3,3059.41,9178.23,Delivered,Tanvi
+ORD0013,2026-03-30,Sunrise Foods,North,Router,12,4285.15,51421.8,Processing,Asha
+ORD0014,2026-06-27,Meridian Bank,North,Router,2,4373.19,8746.38,Shipped,Divya
+ORD0015,2026-04-06,Vertex Telecom,South,Docking Station,16,7185.44,114967.04,Delivered,Divya
+ORD0016,2026-04-23,Sunrise Foods,East,Docking Station,18,7333.82,132008.76,Delivered,Kiran
+ORD0017,2026-07-25,Apex Retail,East,Laptop,6,53082.14,318492.84,Processing,Kiran
+ORD0018,2026-04-21,Pioneer Textiles,South,Keyboard,10,1425.61,14256.1,Processing,Manish
+ORD0019,2026-03-03,Harbor Energy,West,Keyboard,5,1528.57,7642.85,Shipped,Tanvi
+ORD0020,2026-05-01,Vertex Telecom,West,Docking Station,18,7419.28,133547.04,Shipped,Tanvi
+ORD0021,2026-08-07,Nimbus Cloud,North,Router,2,4360.77,8721.54,Delivered,Sameer
+ORD0022,2026-09-05,Pioneer Textiles,West,Printer,2,8642.14,17284.28,Delivered,Manish
+ORD0023,2026-05-13,Meridian Bank,South,Laptop,3,57058.83,171176.49,Delivered,Manish
+ORD0024,2026-03-17,Nimbus Cloud,East,Keyboard,16,1443.43,23094.88,Shipped,Sameer
+ORD0025,2026-05-30,Crest Education,South,Laptop,5,52812.03,264060.15,Shipped,Tanvi
+ORD0026,2026-05-20,Meridian Bank,West,Monitor,17,11427.71,194271.07,Processing,Sameer
+ORD0027,2026-07-11,Pioneer Textiles,South,Headset,3,3262.78,9788.34,Delivered,Sameer
+ORD0028,2026-03-09,Sunrise Foods,North,Docking Station,8,7524.44,60195.52,Processing,Kiran
+ORD0029,2026-07-28,Orion Pharma,East,Docking Station,8,7738.75,61910.0,Delivered,Tanvi
+ORD0030,,Zenith Auto,North,Laptop,1,56595.63,56595.63,Processing,Sameer
+ORD0031,2026-05-19,BlueWave Logistics,North,Router,12,4704.75,62679.16,Delivered,Kiran
+ORD0032,2026-03-19,Harbor Energy,,Router,7,4426.98,30988.86,Shipped,Tanvi
+ORD0033,2026-09-21,Vertex Telecom,North,Keyboard,3,1550.2,4650.6,Shipped,Kiran
+ORD0034,2026-05-03,Nimbus Cloud,East,Router,11,4314.04,47454.44,Delivered,Tanvi
+ORD0035,2026-11-07,,East,Monitor,6,12591.73,75550.38,Delivered,Manish
+ORD0036,2026-05-26,Meridian Bank,North,Docking Station,20,7860.23,157204.6,Delivered,Asha
+ORD0037,2027-02-05,Vertex Telecom,North,Docking Station,4,7519.94,30079.76,Delivered,Asha
+ORD0038,2026-07-21,Harbor Energy,South,Keyboard,7,1468.94,10282.58,Delivered,Manish
+ORD0039,2026-05-24,Nimbus Cloud,East,Router,5,4302.41,21512.05,Processing,Kiran
+ORD0040,2026-11-12,Nimbus Cloud,North,Printer,5,9021.16,45105.8,Processing,Asha
+ORD0041,2026-03-24,Harbor Energy,West,Docking Station,5,7254.26,36271.3,Processing,Asha
+ORD0042,2026-03-19,BlueWave Logistics,West,Keyboard,17,1504.61,25578.37,Delivered,Kiran
+ORD0043,2026-03-07,Nimbus Cloud,West,Keyboard,2,1540.84,3081.68,Delivered,Divya
+ORD0044,2026-03-04,Orion Pharma,South,Keyboard,20,1571.0,31420.0,Shipped,Manish
+ORD0045,2026-07-18,Crest Education,South,Printer,16,9006.98,144111.68,Processing,Kiran
+ORD0046,2026-09-20,Vertex Telecom,East,Docking Station,15,7227.85,108417.75,Delivered,Asha
+ORD0047,2026-08-05,Lotus Hospitality,South,Headset,8,3177.07,25416.56,Delivered,Kiran
+ORD0048,2026-09-12,Nimbus Cloud,North,Headset,12,3085.75,37029.0,Delivered,Divya
+ORD0049,2026-07-30,Meridian Bank,East,Router,6,4720.44,28322.64,Processing,Divya
+ORD0050,2026-06-11,BlueWave Logistics,South,Keyboard,14,1454.36,20361.04,Delivered,Sameer
+ORD0051,2026-11-12,Vertex Telecom,South,Printer,15,8946.41,134196.15,Processing,Manish
+ORD0052,2026-09-25,Orion Pharma,West,Keyboard,17,1569.12,26675.04,Delivered,Sameer
+ORD0053,2026-08-21,Zenith Auto,North,Keyboard,2,1560.88,3121.76,Shipped,Tanvi
+ORD0054,2026-03-03,Harbor Energy,East,Docking Station,9,7429.46,66865.14,Delivered,Asha
+ORD0055,2026-08-20,Vertex Telecom,West,Keyboard,2,1544.94,3089.88,Delivered,Asha
+ORD0056,2026-10-10,Harbor Energy,North,Headset,3,3296.52,9889.56,Delivered,Sameer
+ORD0057,2026-06-01,Pioneer Textiles,East,Docking Station,4,7465.33,34726.78,Delivered,Manish
+ORD0058,2026-07-22,BlueWave Logistics,North,Monitor,2,12032.3,24064.6,Delivered,Asha
+ORD0059,2026-06-18,Pioneer Textiles,North,Monitor,7,12518.7,87630.9,Delivered,Divya
+ORD0060,2026-11-12,Zenith Auto,West,Printer,6,8793.47,52760.82,Delivered,Asha
+ORD0061,2026-08-16,Pioneer Textiles,,Headset,17,3216.34,54677.78,Delivered,Divya
+ORD0062,2026-05-04,Pioneer Textiles,South,Laptop,14,55860.8,782051.2,Delivered,Kiran
+ORD0063,2026-09-11,Vertex Telecom,South,Keyboard,7,1549.84,10848.88,Delivered,Kiran
+ORD0064,2026-07-14,Vertex Telecom,North,Laptop,3,55689.97,167069.91,Delivered,Asha
+ORD0065,2026-06-30,Harbor Energy,North,Headset,13,3318.57,43141.41,Delivered,Asha
+ORD0066,2026-04-07,Apex Retail,South,Router,6,4345.89,26075.34,Delivered,Sameer
+ORD0067,2026-06-16,Orion Pharma,South,Printer,11,8770.0,96470.0,Delivered,Asha
+ORD0068,2026-07-02,Pioneer Textiles,North,Keyboard,13,1437.58,18688.54,Delivered,Manish
+ORD0069,2026-10-07,Meridian Bank,East,Docking Station,1,7193.14,7193.14,Processing,Asha
+ORD0070,2026-07-25,BlueWave Logistics,North,Router,1,4409.84,4409.84,Processing,Divya
+ORD0071,2026-03-13,Meridian Bank,South,Docking Station,11,7665.51,84320.61,Processing,Tanvi
+ORD0072,2026-03-04,Lotus Hospitality,East,Monitor,2,12389.83,24779.66,Processing,Kiran
+ORD0073,2026-11-13,Lotus Hospitality,North,Printer,17,9061.63,154047.71,Delivered,Asha
+ORD0074,2026-09-29,Vertex Telecom,East,Laptop,5,55754.16,278770.8,Processing,Asha
+ORD0075,2026-07-19,Nimbus Cloud,South,Headset,1,3240.39,3240.39,Delivered,Divya
+ORD0076,2026-03-09,Pioneer Textiles,West,Docking Station,3,7686.2,23058.6,Processing,Asha
+ORD0077,2026-10-14,Zenith Auto,North,Headset,16,3120.7,49931.2,Delivered,Kiran
+ORD0078,2026-05-10,BlueWave Logistics,East,Headset,15,3198.06,47970.9,Delivered,Asha
+ORD0079,2026-09-07,Sunrise Foods,South,Printer,7,8619.72,60338.04,Delivered,Manish
+ORD0080,2026-10-21,Nimbus Cloud,South,Printer,5,8561.22,42806.1,Delivered,Tanvi
+ORD0081,2026-03-02,Zenith Auto,East,Monitor,16,11749.03,187984.48,Shipped,Divya
+ORD0082,2026-08-11,Zenith Auto,West,Docking Station,4,7869.98,31479.92,Shipped,Asha
+ORD0083,2026-03-07,Nimbus Cloud,South,Keyboard,15,1436.47,21547.05,Shipped,Kiran
+ORD0084,2026-09-10,Crest Education,South,Monitor,3,12097.77,36293.31,Delivered,Kiran
+ORD0085,2026-09-25,Crest Education,South,Printer,17,8801.61,149627.37,Delivered,Divya
+ORD0086,2026-11-20,Nimbus Cloud,East,Router,13,4286.18,55720.34,Shipped,Sameer
+ORD0087,2026-05-13,Sunrise Foods,West,Headset,5,3173.18,15865.9,Delivered,Asha
+ORD0088,2026-09-21,Orion Pharma,West,Keyboard,11,1550.87,17059.57,Delivered,Sameer
+ORD0089,2026-10-13,Sunrise Foods,,Keyboard,3,1483.93,4451.79,Delivered,Asha
+ORD0090,2026-06-28,Lotus Hospitality,North,Keyboard,4,1432.74,5730.96,Delivered,Sameer
+ORD0091,2026-05-14,Vertex Telecom,West,Router,17,4417.02,75089.34,Shipped,Manish
+ORD0092,2026-10-27,Crest Education,East,Printer,7,9197.62,64383.34,Shipped,Manish
+ORD0093,2026-06-28,Nimbus Cloud,West,Docking Station,5,7608.37,38041.85,Processing,Kiran
+ORD0094,2026-06-30,Zenith Auto,South,Monitor,16,11897.84,190365.44,Delivered,Divya
+ORD0095,2026-05-04,BlueWave Logistics,North,Headset,8,3136.27,25090.16,Delivered,Asha
+ORD0096,2026-03-12,Pioneer Textiles,North,Monitor,17,12487.15,212281.55,Shipped,Sameer
+ORD0097,2026-08-15,Orion Pharma,West,Docking Station,15,7445.57,111683.55,Delivered,Sameer
+ORD0098,2026-05-17,Zenith Auto,,Printer,3,8837.36,26512.08,Delivered,Tanvi
+ORD0099,2026-08-06,Vertex Telecom,South,Docking Station,14,7412.13,103769.82,Delivered,Asha
+ORD0100,2026-05-21,Meridian Bank,North,Router,9,4533.43,40800.87,Delivered,Sameer
+ORD0101,2026-04-07,Vertex Telecom,South,Monitor,13,11879.71,154436.23,Delivered,Kiran
+ORD0102,2026-03-24,Harbor Energy,East,Laptop,14,56152.31,786132.34,Delivered,Asha
+ORD0103,2026-04-06,Orion Pharma,West,Router,17,4659.96,79219.32,Delivered,Kiran
+ORD0104,2026-09-27,Crest Education,East,Monitor,17,12566.27,213626.59,Delivered,Manish
+ORD0105,2026-09-18,Orion Pharma,West,Docking Station,2,7126.02,14252.04,Delivered,Kiran
+ORD0106,2026-04-12,Crest Education,West,Headset,9,3209.04,28881.36,Delivered,Asha
+ORD0107,2026-08-15,Vertex Telecom,South,Keyboard,17,1566.53,26631.01,Delivered,Manish
+ORD0108,2026-03-31,Zenith Auto,South,Laptop,1,55206.12,55206.12,Delivered,Divya
+ORD0109,2026-11-07,Vertex Telecom,South,Printer,8,9042.3,72338.4,Delivered,Asha
+ORD0110,2026-04-20,BlueWave Logistics,South,Monitor,16,12461.82,199389.12,Delivered,Tanvi
+ORD0111,2026-11-04,Crest Education,South,Router,-12,4377.05,52524.6,Shipped,Sameer
+ORD0112,2026-06-25,Crest Education,West,Headset,13,3103.39,40344.07,Delivered,Divya
+ORD0113,2026-08-14,Orion Pharma,East,Monitor,10,12319.03,123190.3,Delivered,Sameer
+ORD0114,2027-01-22,Harbor Energy,North,Docking Station,10,7206.76,72067.6,Delivered,Divya
+ORD0115,2026-09-08,Vertex Telecom,West,Router,2,4701.94,9403.88,Delivered,Asha
+ORD0116,2026-10-22,Meridian Bank,East,Printer,5,8923.85,44619.25,Shipped,Tanvi
+ORD0117,2026-08-29,Sunrise Foods,North,Keyboard,4,1574.63,6298.52,Delivered,Tanvi
+ORD0118,2026-05-12,Sunrise Foods,South,Printer,15,8578.7,128680.5,Shipped,Kiran
+ORD0119,2026-10-11,Sunrise Foods,,Laptop,1,52680.33,52680.33,Delivered,Manish
+ORD0120,2026-06-16,Vertex Telecom,West,Docking Station,7,7410.1,51870.7,Delivered,Tanvi
+ORD0121,2026-04-07,Orion Pharma,South,Router,7,4442.72,31099.04,Delivered,Tanvi
+ORD0122,2026-07-18,Lotus Hospitality,East,Router,1,4559.25,4559.25,Delivered,Divya
+ORD0123,N/A,Zenith Auto,North,Laptop,15,52594.19,788912.85,Delivered,Manish
+ORD0124,2026-10-30,Zenith Auto,South,Keyboard,12,1465.85,17590.2,Delivered,Sameer
+ORD0125,2026-10-19,Apex Retail,North,Laptop,20,57290.53,1145810.6,Delivered,Divya
+ORD0126,2026-05-08,Zenith Auto,East,Headset,15,3345.25,50178.75,Shipped,Kiran
+ORD0127,2026-06-19,Crest Education,North,Router,6,4278.92,25673.52,Processing,Kiran
+ORD0128,2026-10-12,Pioneer Textiles,North,Keyboard,11,1494.12,16435.32,Shipped,Kiran
+ORD0129,2026-11-04,Nimbus Cloud,South,Monitor,14,11477.68,160687.52,Delivered,Divya
+ORD0130,2026-10-09,Orion Pharma,West,Laptop,3,53706.9,161120.7,Shipped,Divya
+ORD0131,2026-09-14,Vertex Telecom,East,Headset,15,3095.42,46431.3,Processing,Tanvi
+ORD0132,2026-09-20,Zenith Auto,South,Monitor,18,12416.38,223494.84,Delivered,Manish
+ORD0133,2026-07-11,Orion Pharma,East,Keyboard,12,1463.11,17557.32,Delivered,Kiran
+ORD0134,2026-08-17,Sunrise Foods,West,Monitor,8,11583.99,92671.92,Shipped,Sameer
+ORD0135,2026-10-01,Lotus Hospitality,East,Monitor,17,12031.57,204536.69,Delivered,Asha
+ORD0136,2026-07-26,Nimbus Cloud,South,Laptop,16,57105.54,913688.64,Delivered,Sameer
+ORD0137,2026-08-14,,South,Monitor,4,11460.47,45841.88,Processing,Kiran
+ORD0138,2026-11-18,BlueWave Logistics,South,Router,20,4391.98,87839.6,Delivered,Asha
+ORD0139,2026-08-09,Zenith Auto,West,Keyboard,11,1446.21,15908.31,Processing,Tanvi
+ORD0140,2026-06-07,Vertex Telecom,South,Headset,7,3300.72,23105.04,Delivered,Manish
+ORD0141,2026-03-13,Pioneer Textiles,East,Keyboard,3,1455.51,4366.53,Delivered,Divya
+ORD0142,2026-09-03,Lotus Hospitality,West,Laptop,13,55902.15,726727.95,Delivered,Divya
+ORD0143,2026-06-29,Lotus Hospitality,South,Headset,9,3171.13,28540.17,Shipped,Asha
+ORD0144,2026-04-23,Vertex Telecom,West,Keyboard,19,1557.55,29593.45,Delivered,Tanvi
+ORD0145,2026-08-09,Apex Retail,East,Monitor,13,12273.64,159557.32,Delivered,Divya
+ORD0146,2026-05-19,Nimbus Cloud,North,Laptop,3,54484.2,163452.6,Delivered,Asha
+ORD0147,2026-05-02,BlueWave Logistics,South,Laptop,18,53033.73,954607.14,Processing,Kiran
+ORD0148,2026-08-26,BlueWave Logistics,West,Monitor,12,11739.95,140879.4,Shipped,Divya
+ORD0149,2026-10-30,Nimbus Cloud,South,Docking Station,7,7351.21,51458.47,Delivered,Manish
+ORD0150,2026-08-31,Lotus Hospitality,North,Headset,13,3067.61,39878.93,Processing,Divya
+ORD0151,2026-08-20,Harbor Energy,North,Printer,7,9296.27,65073.89,Delivered,Divya
+ORD0152,2026-09-19,Meridian Bank,North,Printer,6,8895.22,53371.32,Delivered,Asha
+ORD0153,2026-06-09,BlueWave Logistics,East,Printer,2,9151.11,18302.22,Processing,Divya
+ORD0154,2026-06-17,Harbor Energy,North,Printer,10,9134.13,91341.3,Shipped,Divya
+ORD0155,2026-04-11,Meridian Bank,West,Headset,12,3182.97,38195.64,Delivered,Manish
+ORD0156,2026-04-01,Meridian Bank,East,Router,15,4380.86,65712.9,Shipped,Asha
+ORD0157,2026-05-18,BlueWave Logistics,East,Laptop,5,54222.16,271110.8,Processing,Manish
+ORD0158,2026-09-16,BlueWave Logistics,South,Headset,2,3053.01,6106.02,Processing,Asha
+ORD0159,2026-09-13,Apex Retail,West,Laptop,17,57171.77,971920.09,Processing,Tanvi
+ORD0160,2026-03-15,Zenith Auto,North,Headset,4,3101.99,12407.96,Delivered,Asha
+ORD0161,2026-07-15,Meridian Bank,South,Docking Station,12,7582.83,90993.96,Processing,Sameer
+ORD0162,2026-03-09,Nimbus Cloud,North,Docking Station,15,7232.68,108490.2,Processing,Sameer
+ORD0163,2026-05-15,Apex Retail,North,Printer,17,8763.66,148982.22,Delivered,Divya
+ORD0164,2026-05-13,Meridian Bank,South,Monitor,9,12215.62,109940.58,Delivered,Manish
+ORD0165,2026-04-04,Pioneer Textiles,West,Laptop,12,57563.85,690766.2,Delivered,Manish
+ORD0166,2026-05-15,Zenith Auto,East,Headset,13,3276.14,42589.82,Delivered,Manish
+ORD0167,2026-10-11,Nimbus Cloud,North,Monitor,12,11796.99,141563.88,Delivered,Manish
+ORD0168,2026-03-02,Zenith Auto,South,Headset,2,3134.84,6269.68,Processing,Tanvi
+ORD0169,2026-07-31,Meridian Bank,South,Keyboard,1,1537.07,1537.07,Processing,Tanvi
+ORD0170,2026-10-28,Meridian Bank,East,Router,14,4505.71,63079.94,Delivered,Manish
+ORD0171,2026-11-20,Harbor Energy,South,Headset,2,3047.13,6094.26,Delivered,Asha
+ORD0172,2026-04-24,Harbor Energy,South,Printer,12,9030.7,108368.4,Processing,Kiran
+ORD0173,2026-03-23,Meridian Bank,North,Monitor,12,12148.72,145784.64,Delivered,Kiran
+ORD0174,not a date,Lotus Hospitality,North,Headset,5,3184.27,15921.35,Delivered,Divya
+ORD0175,2026-10-24,Lotus Hospitality,South,Docking Station,9,7850.35,70653.15,Processing,Tanvi
+ORD0176,2026-03-01,Crest Education,East,Printer,15,9091.69,136375.35,Delivered,Kiran
+ORD0177,2026-11-09,Vertex Telecom,North,Laptop,2,52588.41,105176.82,Delivered,Kiran
+ORD0178,2026-08-13,Meridian Bank,East,Laptop,4,52317.93,209271.72,Delivered,Manish
+ORD0179,2026-04-23,Harbor Energy,North,Printer,17,9132.84,155258.28,Processing,Sameer
+ORD0180,2026-03-22,Crest Education,West,Laptop,10,55692.8,556928.0,Shipped,Divya
+ORD0181,2026-04-04,Meridian Bank,North,Headset,15,3065.75,45986.25,Delivered,Sameer
+ORD0182,2026-07-10,Crest Education,West,Monitor,2,11547.92,23095.84,Delivered,Tanvi
+ORD0183,2026-07-09,Zenith Auto,North,Printer,14,9167.16,128340.24,Delivered,Manish
+ORD0184,2026-07-24,Crest Education,North,Laptop,6,53682.03,322092.18,Delivered,Tanvi
+ORD0185,2026-06-06,,North,Keyboard,7,1557.02,10899.14,Shipped,Tanvi
+ORD0186,2026-11-18,Apex Retail,East,Headset,18,3190.24,57424.32,Delivered,Manish
+ORD0187,2026-10-13,Harbor Energy,North,Keyboard,7,1483.73,10386.11,Delivered,Asha
+ORD0188,2026-08-31,Sunrise Foods,North,Laptop,4,52836.73,211346.92,Delivered,Asha
+ORD0189,2026-10-31,Crest Education,West,Laptop,5,56059.44,280297.2,Delivered,Asha
+ORD0190,2026-08-11,Pioneer Textiles,West,Docking Station,19,7696.33,146230.27,Shipped,Asha
+ORD0191,2026-11-04,Apex Retail,West,Monitor,7,11643.79,81506.53,Delivered,Divya
+ORD0192,2026-08-09,Zenith Auto,South,Laptop,5,52788.24,263941.2,Delivered,Divya
+ORD0193,2026-06-30,Apex Retail,South,Keyboard,1,1477.64,1839.57,Delivered,Manish
+ORD0194,2026-11-06,Vertex Telecom,West,Printer,16,9316.24,149059.84,Shipped,Manish
+ORD0195,2026-10-28,Pioneer Textiles,North,Docking Station,4,7385.09,29540.36,Delivered,Manish
+ORD0196,2026-11-21,Pioneer Textiles,North,Docking Station,10,7252.78,72527.8,Delivered,Asha
+ORD0197,2026-03-15,Crest Education,North,Laptop,12,54949.53,659394.36,Shipped,Manish
+ORD0198,2026-09-01,Zenith Auto,North,Keyboard,17,1464.09,24889.53,Delivered,Divya
+ORD0199,2026-10-11,Nimbus Cloud,West,Monitor,4,12526.45,50105.8,Delivered,Sameer
+ORD0200,2026-10-08,Vertex Telecom,West,Laptop,13,57356.78,745638.14,Delivered,Kiran
+ORD0201,2026-03-10,Meridian Bank,East,Keyboard,9,1489.21,13402.89,Delivered,Divya
+ORD0202,2026-11-04,Sunrise Foods,South,Monitor,18,12112.91,218032.38,Processing,Kiran
+ORD0203,2026-06-09,Meridian Bank,East,Docking Station,15,7621.58,114323.7,Shipped,Tanvi
+ORD0204,2026-09-18,Sunrise Foods,East,Docking Station,9,7559.38,68034.42,Delivered,Manish
+ORD0205,2026-09-03,Crest Education,North,Monitor,9,11761.81,105856.29,Delivered,Tanvi
+ORD0206,2026-08-31,Orion Pharma,South,Keyboard,20,1503.33,30066.6,Delivered,Sameer
+ORD0207,2026-09-30,Orion Pharma,East,Headset,4,3092.67,12370.68,Delivered,Kiran
+ORD0208,2026-04-13,Zenith Auto,North,Docking Station,10,7674.97,76749.7,Delivered,Tanvi
+ORD0209,2026-05-07,Nimbus Cloud,West,Laptop,9,53385.44,480468.96,Delivered,Divya
+ORD0210,2026-03-10,Lotus Hospitality,South,Docking Station,14,7645.08,107031.12,Shipped,Asha
+ORD0211,2026-04-28,Apex Retail,North,Monitor,9,12124.45,109120.05,Shipped,Tanvi
+ORD0212,2026-04-20,Orion Pharma,North,Printer,19,9224.19,175259.61,Delivered,Tanvi
+ORD0213,2026-07-11,Lotus Hospitality,West,Laptop,15,54628.91,819433.65,Shipped,Kiran
+ORD0214,2026-09-02,Zenith Auto,East,Docking Station,13,7659.86,99578.18,Shipped,Divya
+ORD0215,2026-03-01,Lotus Hospitality,North,Laptop,20,56971.96,1139439.2,Delivered,Asha
+ORD0216,2026-09-28,Apex Retail,South,Router,16,4683.69,74939.04,Processing,Kiran
+ORD0217,2026-10-01,Harbor Energy,East,Monitor,7,12023.06,84161.42,Processing,Kiran
+ORD0218,2026-05-16,Pioneer Textiles,South,Headset,16,3203.9,51262.4,Shipped,Tanvi
+ORD0219,2026-08-19,Vertex Telecom,,Router,7,4720.63,33044.41,Processing,Sameer
+ORD0220,2026-05-10,Vertex Telecom,West,Headset,2,3120.79,6241.58,Delivered,Asha
+ORD0221,2026-05-25,Harbor Energy,South,Router,14,4557.85,63809.9,Delivered,Kiran
+ORD0222,2026-08-01,Vertex Telecom,East,Keyboard,13,1565.99,25525.3,Delivered,Kiran
+ORD0223,2026-08-15,Nimbus Cloud,North,Monitor,3,12371.49,37114.47,Delivered,Sameer
+ORD0224,2026-06-24,Pioneer Textiles,North,Headset,14,3189.79,44657.06,Shipped,Sameer
+ORD0225,2026-05-13,Lotus Hospitality,South,Docking Station,8,7325.57,58604.56,Shipped,Tanvi
+ORD0226,2026-07-01,Sunrise Foods,,Monitor,16,11403.23,182451.68,Delivered,Sameer
+ORD0227,2026-10-09,Lotus Hospitality,South,Router,16,4467.82,71485.12,Delivered,Sameer
+ORD0228,2026-06-08,,South,Docking Station,13,7167.8,93181.4,Processing,Asha
+ORD0229,2026-10-16,Lotus Hospitality,South,Headset,1,3107.12,3107.12,Delivered,Manish
+ORD0230,2026-07-25,Meridian Bank,East,Laptop,19,53035.03,1007665.57,Delivered,Kiran
+ORD0231,2026-08-28,Harbor Energy,West,Monitor,13,12350.01,160550.13,Processing,Tanvi
+ORD0232,2026-08-04,Pioneer Textiles,West,Docking Station,10,7273.03,72730.3,Shipped,Tanvi
+ORD0233,2026-04-21,Orion Pharma,North,Laptop,18,52901.32,952223.76,Shipped,Divya
+ORD0234,2026-09-09,Crest Education,East,Printer,2,8985.93,17971.86,Delivered,Divya
+ORD0235,2026-11-18,Meridian Bank,South,Monitor,18,12119.52,218151.36,Shipped,Tanvi
+ORD0236,2026-03-28,Sunrise Foods,East,Printer,16,9148.77,146380.32,Shipped,Tanvi
+ORD0237,2026-11-07,Apex Retail,West,Laptop,6,55753.73,334522.38,Delivered,Asha
+ORD0238,2026-09-09,Apex Retail,North,Printer,16,8986.21,143779.36,Shipped,Tanvi
+ORD0239,2026-05-18,Sunrise Foods,East,Monitor,11,11513.36,126646.96,Processing,Manish
+ORD0240,2026-05-30,Vertex Telecom,South,Docking Station,7,7338.11,51366.77,Processing,Asha
+ORD0241,2026-03-14,,South,Docking Station,10,7344.66,73446.6,Processing,Sameer
+ORD0242,2026-08-09,Lotus Hospitality,East,Docking Station,17,7383.61,125521.37,Delivered,Sameer
+ORD0243,2026-09-17,Harbor Energy,West,Monitor,11,12255.82,134814.02,Delivered,Divya
+ORD0244,2026-10-27,Vertex Telecom,South,Headset,18,3323.39,59821.02,Delivered,Asha
+ORD0245,2026-03-23,Harbor Energy,West,Laptop,7,56770.79,397395.53,Processing,Manish
+ORD0246,2026-10-10,Orion Pharma,,Printer,13,9105.03,118365.39,Shipped,Tanvi
+ORD0247,2026-08-21,Apex Retail,East,Docking Station,6,7201.02,43206.12,Delivered,Tanvi
+ORD0248,2027-02-12,Zenith Auto,South,Laptop,12,57045.57,684546.84,Delivered,Kiran
+ORD0249,2026-04-15,Harbor Energy,West,Router,2,4418.31,8836.62,Shipped,Manish
+ORD0250,2026-04-20,Harbor Energy,East,Printer,2,9292.28,18584.56,Shipped,Asha
+ORD0251,2026-09-03,Nimbus Cloud,East,Laptop,13,55516.24,721711.12,Processing,Asha
+ORD0252,2026-09-05,Lotus Hospitality,West,Laptop,16,53417.52,854680.32,Shipped,Asha
+ORD0253,2026-10-07,Orion Pharma,West,Laptop,4,57676.57,230706.28,Delivered,Divya
+ORD0254,2026-07-20,Nimbus Cloud,North,Laptop,9,56206.43,505857.87,Delivered,Sameer
+ORD0255,2026-10-09,Zenith Auto,East,Docking Station,5,7672.29,38361.45,Shipped,Tanvi
+ORD0256,2026-11-16,Apex Retail,West,Keyboard,2,1532.58,3065.16,Processing,Asha
+ORD0257,2026-08-29,Nimbus Cloud,West,Router,10,4415.62,44156.2,Delivered,Sameer
+ORD0258,2026-08-28,Meridian Bank,West,Printer,15,8972.82,134592.3,Delivered,Tanvi
+ORD0259,2026-04-04,Zenith Auto,South,Monitor,14,11972.35,167612.9,Delivered,Sameer
+ORD0260,2026-06-04,Harbor Energy,West,Laptop,20,57606.73,1152134.6,Delivered,Manish
+ORD0261,2027-01-28,Vertex Telecom,East,Docking Station,10,7563.5,75635.0,Shipped,Manish
+ORD0262,2026-06-29,Crest Education,West,Docking Station,8,7730.61,61844.88,Delivered,Sameer
+ORD0263,2026-10-31,Zenith Auto,North,Keyboard,14,1448.59,20280.26,Processing,Kiran
+ORD0264,2026-03-11,Sunrise Foods,West,Keyboard,18,1527.7,27498.6,Processing,Manish
+ORD0265,2026-07-25,Zenith Auto,West,Router,13,4365.19,56747.47,Shipped,Divya
+ORD0266,2026-11-17,Vertex Telecom,East,Headset,7,3336.32,23354.24,Processing,Asha
+ORD0267,2026-07-25,Vertex Telecom,South,Printer,12,9244.95,110939.4,Processing,Sameer
+ORD0268,2026-08-17,Orion Pharma,North,Router,17,4540.2,77183.4,Delivered,Kiran
+ORD0269,2026-05-22,Vertex Telecom,North,Docking Station,10,7397.12,82668.15,Delivered,Asha
+ORD0270,2026-05-15,Lotus Hospitality,East,Router,12,4664.87,55978.44,Delivered,Kiran
+ORD0271,2026-07-01,Pioneer Textiles,West,Keyboard,20,1429.55,28591.0,Delivered,Asha
+ORD0272,2026-08-04,Zenith Auto,South,Monitor,19,11983.58,227688.02,Shipped,Asha
+ORD0273,2026-09-15,Zenith Auto,West,Router,19,4643.47,88225.93,Delivered,Kiran
+ORD0274,2026-10-26,Apex Retail,South,Monitor,13,11500.39,149505.07,Shipped,Divya
+ORD0275,2026-05-02,BlueWave Logistics,West,Docking Station,3,7772.23,23316.69,Delivered,Sameer
+ORD0276,2026-03-07,Vertex Telecom,North,Printer,8,9126.57,73012.56,Shipped,Kiran
+ORD0277,2026-07-31,Meridian Bank,West,Keyboard,8,1573.76,12590.08,Delivered,Sameer
+ORD0278,2026-10-28,Zenith Auto,East,Laptop,18,57225.15,1030052.7,Delivered,Asha
+ORD0279,2026-08-12,Lotus Hospitality,South,Monitor,11,12305.94,135365.34,Processing,Manish
+ORD0280,2026-05-15,Zenith Auto,East,Router,4,4486.83,17947.32,Delivered,Sameer
+ORD0281,2026-07-22,Meridian Bank,West,Router,13,4350.86,56561.18,Shipped,Tanvi
+ORD0282,2026-08-01,BlueWave Logistics,South,Monitor,2,11588.35,23176.7,Delivered,Divya
+ORD0283,2026-10-14,Nimbus Cloud,South,Laptop,13,56882.37,739470.81,Delivered,Kiran
+ORD0284,2026-09-09,Sunrise Foods,North,Router,4,4557.68,18230.72,Delivered,Kiran
+ORD0285,2026/13/45,Nimbus Cloud,North,Headset,15,3217.08,48256.2,Delivered,Divya
+ORD0286,2026-07-06,Harbor Energy,South,Router,8,4345.06,34760.48,Delivered,Kiran
+ORD0287,2026-04-02,Nimbus Cloud,West,Keyboard,16,1441.39,23062.24,Delivered,Manish
+ORD0288,2026-06-28,BlueWave Logistics,South,Laptop,7,55329.68,387307.76,Delivered,Sameer
+ORD0289,2026-07-23,BlueWave Logistics,East,Router,-9,4724.14,42517.26,Delivered,Divya
+ORD0290,2026-06-24,Meridian Bank,West,Monitor,2,12398.79,24797.58,Shipped,Manish
+ORD0291,2026-11-21,Pioneer Textiles,South,Keyboard,17,1446.02,24582.34,Delivered,Sameer
+ORD0292,2026-08-02,Zenith Auto,North,Router,2,4685.39,9370.78,Delivered,Kiran
+ORD0293,2026-08-13,Harbor Energy,West,Printer,8,9190.46,73523.68,Delivered,Manish
+ORD0294,2026-08-24,Orion Pharma,North,Headset,16,3283.61,52537.76,Processing,Tanvi
+ORD0295,2026-08-10,Apex Retail,West,Headset,7,3226.54,22585.78,Processing,Divya
+ORD0296,2026-05-28,Sunrise Foods,South,Docking Station,2,7513.84,15027.68,Shipped,Asha
+ORD0297,2026-03-22,Meridian Bank,South,Laptop,14,57256.19,801586.66,Delivered,Kiran
+ORD0298,2026-05-15,Harbor Energy,West,Printer,12,8583.0,102996.0,Delivered,Manish
+ORD0299,2026-05-23,Crest Education,North,Router,17,4307.1,73220.7,Delivered,Tanvi
+ORD0300,2026-10-21,Zenith Auto,West,Docking Station,13,7557.23,98243.99,Shipped,Divya
+ORD0301,2026-09-14,Apex Retail,North,Printer,1,9027.46,9027.46,Delivered,Kiran
+ORD0302,2026-06-15,Zenith Auto,West,Printer,6,8701.09,52206.54,Delivered,Asha
+ORD0303,2026-03-29,Pioneer Textiles,North,Headset,7,3123.65,21865.55,Shipped,Asha
+ORD0304,2026-10-29,Zenith Auto,West,Keyboard,4,1532.56,6130.24,Shipped,Divya
+ORD0305,2026-09-26,BlueWave Logistics,West,Printer,17,9235.36,157001.12,Shipped,Kiran
+ORD0306,2026-07-28,Meridian Bank,East,Printer,19,8754.69,166339.11,Shipped,Kiran
+ORD0307,2026-05-06,Crest Education,East,Docking Station,1,7828.19,7828.19,Processing,Manish
+ORD0308,2026-10-26,Sunrise Foods,South,Printer,2,8906.07,17812.14,Shipped,Kiran
+ORD0309,2026-06-10,Vertex Telecom,West,Docking Station,11,7661.65,84278.15,Delivered,Manish
+ORD0310,2026-04-19,Lotus Hospitality,West,Monitor,12,11699.14,140389.68,Delivered,Asha
+ORD0311,2026-04-14,Orion Pharma,West,Printer,6,8612.34,51674.04,Delivered,Kiran
+ORD0312,2026-04-03,Lotus Hospitality,West,Router,13,4624.46,60117.98,Delivered,Asha
+ORD0313,2026-07-05,Lotus Hospitality,West,Docking Station,-20,7324.33,146486.6,Processing,Asha
+ORD0314,2026-04-13,Orion Pharma,West,Keyboard,4,1503.05,6012.2,Delivered,Asha
+ORD0315,2026-09-21,Apex Retail,South,Keyboard,12,1522.13,18265.56,Delivered,Divya
+ORD0316,2026-04-10,BlueWave Logistics,North,Printer,18,9388.73,168997.14,Delivered,Divya
+ORD0317,2026-10-08,Crest Education,South,Printer,10,8796.7,87967.0,Shipped,Manish
+ORD0318,2026-05-08,Orion Pharma,South,Headset,19,3110.92,59107.48,Shipped,Manish
+ORD0319,2026-06-16,Apex Retail,North,Keyboard,20,1496.68,29933.6,Delivered,Kiran
+ORD0320,2026-05-03,Apex Retail,South,Monitor,17,12055.1,204936.7,Delivered,Kiran
+ORD0321,2026-07-06,Zenith Auto,North,Keyboard,18,1473.82,26528.76,Delivered,Asha
+ORD0322,2026-10-18,Harbor Energy,South,Docking Station,1,7243.93,7243.93,Shipped,Tanvi
+ORD0323,2026-04-10,Sunrise Foods,West,Laptop,17,54383.38,924517.46,Processing,Kiran
+ORD0324,2026-05-25,Meridian Bank,North,Headset,5,3173.36,15866.8,Processing,Manish
+ORD0325,2026-03-01,BlueWave Logistics,East,Docking Station,9,7740.9,69668.1,Delivered,Tanvi
+ORD0326,2026-09-30,Apex Retail,East,Headset,5,3172.17,15860.85,Processing,Manish
+ORD0327,2026-09-06,Vertex Telecom,South,Laptop,16,54436.21,870979.36,Processing,Manish
+ORD0328,2026-04-01,Zenith Auto,South,Laptop,13,56934.27,740145.51,Delivered,Sameer
+ORD0329,2026-05-09,Lotus Hospitality,South,Router,17,4524.91,76923.47,Delivered,Tanvi
+ORD0330,2026-06-21,Meridian Bank,South,Docking Station,16,7410.51,118568.16,Delivered,Divya
+ORD0331,2026-10-07,Sunrise Foods,South,Printer,13,9073.42,117954.46,Processing,Kiran
+ORD0332,2026-11-16,Apex Retail,West,Keyboard,7,1570.82,10995.74,Delivered,Manish
+ORD0333,2026-06-15,Pioneer Textiles,East,Router,10,4689.14,46891.4,Processing,Manish
+ORD0334,2026-05-22,Apex Retail,South,Headset,14,3164.65,44305.1,Shipped,Asha
+ORD0335,2026-10-02,Vertex Telecom,South,Headset,3,3208.08,9624.24,Processing,Divya
+ORD0336,2026-09-04,Orion Pharma,East,Headset,18,3337.09,60067.62,Shipped,Divya
+ORD0337,2026-05-30,Crest Education,West,Router,20,4679.62,93592.4,Delivered,Sameer
+ORD0338,2026-06-15,Pioneer Textiles,North,Keyboard,12,1571.76,18861.12,Delivered,Tanvi
+ORD0339,2026-03-06,Vertex Telecom,North,Keyboard,11,1548.08,17028.88,Processing,Sameer
+ORD0340,2026-08-17,Vertex Telecom,North,Docking Station,17,7280.85,123774.45,Delivered,Tanvi
+ORD0341,2026-10-31,Crest Education,East,Printer,20,8645.96,172919.2,Delivered,Asha
+ORD0342,2026-06-19,Vertex Telecom,West,Keyboard,18,1425.59,25660.62,Processing,Asha
+ORD0343,2026-03-12,Pioneer Textiles,South,Headset,1,3102.93,3102.93,Processing,Manish
+ORD0344,2026-09-20,Meridian Bank,North,Monitor,19,11638.26,221126.94,Processing,Manish
+ORD0345,2026-08-26,Pioneer Textiles,East,Laptop,1,52800.57,52800.57,Shipped,Manish
+ORD0346,2026-06-09,Meridian Bank,North,Router,2,4567.55,9135.1,Delivered,Sameer
+ORD0347,2026-10-02,Harbor Energy,West,Monitor,2,11719.93,23439.86,Delivered,Kiran
+ORD0348,2026-10-25,Orion Pharma,East,Router,20,4448.55,88971.0,Processing,Asha
+ORD0349,2026-07-17,Orion Pharma,West,Router,2,4554.08,9108.16,Delivered,Manish
+ORD0350,2026-04-02,Zenith Auto,East,Docking Station,6,7361.1,44166.6,Processing,Sameer
+ORD0351,2026-05-06,Lotus Hospitality,North,Router,3,4384.32,13152.96,Shipped,Sameer
+ORD0352,2026-07-20,BlueWave Logistics,North,Router,16,4285.09,68561.44,Delivered,Sameer
+ORD0353,2026-06-26,Vertex Telecom,South,Router,6,4278.43,25670.58,Delivered,Sameer
+ORD0354,2026-10-19,BlueWave Logistics,East,Printer,13,8852.29,115079.77,Delivered,Manish
+ORD0355,2026-06-29,Sunrise Foods,North,Monitor,13,11629.43,151182.59,Shipped,Asha
+ORD0356,2026-09-03,Orion Pharma,North,Keyboard,1,1476.21,1476.21,Delivered,Kiran
+ORD0357,2026-09-17,Pioneer Textiles,East,Keyboard,18,1550.25,27904.5,Shipped,Kiran
+ORD0358,2026-04-28,Vertex Telecom,North,Monitor,12,11823.5,141882.0,Delivered,Divya
+ORD0359,2026-04-04,Lotus Hospitality,North,Printer,7,8754.55,61281.85,Delivered,Manish
+ORD0360,2026-07-18,Vertex Telecom,North,Router,19,4720.49,89689.31,Delivered,Asha
+ORD0361,2026-07-06,Crest Education,East,Headset,17,3069.27,52177.59,Delivered,Tanvi
+ORD0362,2026-11-14,Vertex Telecom,West,Headset,19,3086.42,58641.98,Delivered,Kiran
+ORD0363,2026-09-27,BlueWave Logistics,South,Keyboard,7,1524.41,10670.87,Processing,Sameer
+ORD0364,2026-10-07,Orion Pharma,South,Monitor,3,12262.46,36787.38,Delivered,Tanvi
+ORD0365,2026-03-29,Lotus Hospitality,North,Router,10,4435.15,44351.5,Delivered,Kiran
+ORD0366,2026-05-26,Vertex Telecom,West,Laptop,12,55987.94,671855.28,Shipped,Kiran
+ORD0367,2026-10-02,Meridian Bank,South,Docking Station,13,7389.09,96058.17,Delivered,Sameer
+ORD0368,2026-11-01,Vertex Telecom,West,Printer,8,9191.33,73530.64,Processing,Kiran
+ORD0369,2026-09-03,Vertex Telecom,West,Router,7,4615.63,32309.41,Processing,Sameer
+ORD0370,2026-07-28,Harbor Energy,East,Headset,6,3220.66,19323.96,Processing,Sameer
+ORD0371,2026-11-21,BlueWave Logistics,South,Router,19,4432.07,84209.33,Delivered,Manish
+ORD0372,2026-09-26,Apex Retail,South,Printer,2,9426.72,18853.44,Delivered,Sameer
+ORD0373,2026-05-04,Crest Education,North,Headset,3,3173.52,9520.56,Delivered,Manish
+ORD0374,2026-04-18,Nimbus Cloud,South,Laptop,12,57454.99,689459.88,Processing,Tanvi
+ORD0375,2026-08-08,Vertex Telecom,North,Headset,15,3202.77,48041.55,Shipped,Kiran
+ORD0376,2026-08-30,Lotus Hospitality,North,Laptop,18,53686.59,966358.62,Processing,Sameer
+ORD0377,2026-05-28,Vertex Telecom,West,Monitor,2,11601.66,23203.32,Delivered,Tanvi
+ORD0378,2026-03-17,Lotus Hospitality,East,Keyboard,5,1445.48,7227.4,Delivered,Tanvi
+ORD0379,2026-04-08,Meridian Bank,South,Monitor,1,12018.46,12018.46,Delivered,Kiran
+ORD0380,2026-07-21,Sunrise Foods,West,Headset,5,3228.02,16140.1,Processing,Divya
+ORD0381,2026-09-03,Harbor Energy,East,Docking Station,6,7632.77,45796.62,Shipped,Kiran
+ORD0382,2027-02-01,Orion Pharma,West,Laptop,10,52318.04,523180.4,Delivered,Sameer
+ORD0383,2026-06-16,Nimbus Cloud,West,Keyboard,7,1441.59,10091.13,Delivered,Sameer
+ORD0384,2026-06-26,Meridian Bank,West,Router,15,4531.13,67966.95,Delivered,Asha
+ORD0385,2026-06-05,Crest Education,South,Router,16,4312.79,69004.64,Delivered,Tanvi
+ORD0386,2026-06-10,Apex Retail,South,Router,14,4494.75,62926.5,Delivered,Tanvi
+ORD0387,2026-07-16,Lotus Hospitality,North,Keyboard,20,1565.29,31305.8,Delivered,Kiran
+ORD0388,2026-05-03,Meridian Bank,South,Headset,1,3048.09,3048.09,Delivered,Kiran
+ORD0389,2026-08-27,BlueWave Logistics,South,Headset,17,3310.63,56280.71,Processing,Sameer
+ORD0390,2026-05-23,Sunrise Foods,North,Router,6,4566.29,27397.74,Delivered,Kiran
+ORD0391,2026-07-15,Orion Pharma,West,Printer,12,9304.04,111648.48,Delivered,Asha
+ORD0392,2026-08-03,Nimbus Cloud,East,Printer,13,9364.68,121740.84,Shipped,Tanvi
+ORD0393,2026-10-11,Meridian Bank,North,Monitor,10,12123.15,121231.5,Delivered,Kiran
+ORD0394,2026-11-01,Nimbus Cloud,East,Router,13,4315.35,56099.55,Delivered,Kiran
+ORD0395,2026-03-05,Vertex Telecom,North,Headset,12,3040.9,36490.8,Delivered,Asha
+ORD0396,2026-04-20,Sunrise Foods,West,Headset,2,3204.68,6409.36,Shipped,Asha
+ORD0397,2026-08-29,Vertex Telecom,South,Headset,6,3329.28,19975.68,Delivered,Divya
+ORD0398,2026-08-13,Nimbus Cloud,West,Docking Station,19,7631.45,144997.55,Processing,Sameer
+ORD0399,2026-09-03,Vertex Telecom,West,Printer,15,8935.54,134033.1,Delivered,Tanvi
+ORD0400,2026-06-22,Harbor Energy,East,Headset,11,3234.93,35584.23,Delivered,Divya
+ORD0401,2026-05-30,Pioneer Textiles,West,Headset,5,3135.78,15678.9,Delivered,Kiran
+ORD0402,2026-09-07,Lotus Hospitality,South,Headset,15,3261.23,48918.45,Processing,Manish
+ORD0403,2026-04-10,Vertex Telecom,South,Router,12,4513.49,54161.88,Delivered,Kiran
+ORD0404,2026-09-25,Orion Pharma,South,Monitor,7,12057.74,84404.18,Delivered,Kiran
+ORD0405,2026-07-28,Pioneer Textiles,East,Printer,9,9188.19,82693.71,Delivered,Manish
+ORD0406,2026-10-11,Vertex Telecom,West,Printer,4,9212.03,36848.12,Shipped,Kiran
+ORD0407,2026-09-24,Lotus Hospitality,West,Docking Station,17,7537.92,128144.64,Shipped,Tanvi
+ORD0408,2026-08-15,Harbor Energy,East,Router,18,4352.06,78337.08,Delivered,Kiran
+ORD0409,2026-07-23,Apex Retail,South,Keyboard,20,1433.63,28672.6,Delivered,Asha
+ORD0410,2026-03-31,Zenith Auto,West,Headset,20,3345.8,66916.0,Delivered,Divya
+ORD0411,2026-08-10,Harbor Energy,West,Laptop,20,57687.41,1153748.2,Delivered,Kiran
+ORD0412,2026-11-16,Zenith Auto,West,Keyboard,11,1545.62,17001.82,Delivered,Sameer
+ORD0413,2026-03-16,Apex Retail,South,Printer,17,9403.23,159854.91,Delivered,Sameer
+ORD0414,2026-09-25,Apex Retail,North,Printer,11,9272.72,101999.92,Delivered,Sameer
+ORD0415,2026-04-10,BlueWave Logistics,West,Monitor,15,11425.54,171383.1,Shipped,Asha
+ORD0416,2026-06-26,Lotus Hospitality,East,Laptop,9,53268.98,479420.82,Delivered,Manish
+ORD0417,2026-07-07,Nimbus Cloud,West,Keyboard,18,1574.59,28342.62,Delivered,Sameer
+ORD0418,2026-11-05,Apex Retail,West,Monitor,16,12002.13,192034.08,Delivered,Manish
+ORD0419,2026-03-23,Meridian Bank,East,Docking Station,20,7419.42,148388.4,Shipped,Kiran
+ORD0420,2026-05-21,Sunrise Foods,North,Docking Station,20,7512.75,150255.0,Delivered,Kiran
+ORD0421,2026-08-27,Sunrise Foods,East,Printer,20,8589.29,171785.8,Delivered,Manish
+ORD0422,2026-06-14,Apex Retail,South,Router,13,4696.84,61058.92,Processing,Divya
+ORD0423,2026-03-31,Harbor Energy,West,Keyboard,8,1428.08,11424.64,Delivered,Tanvi
+ORD0424,2026-07-05,BlueWave Logistics,South,Headset,5,3127.25,15636.25,Delivered,Manish
+ORD0425,2026-09-11,Crest Education,West,Printer,17,9075.97,154291.49,Processing,Asha
+ORD0426,2026-10-02,Sunrise Foods,South,Docking Station,7,7705.72,53940.04,Delivered,Kiran
+ORD0427,2026-05-31,Crest Education,South,Headset,3,3137.28,9411.84,Processing,Tanvi
+ORD0428,2026-04-28,Sunrise Foods,West,Monitor,12,12447.43,149369.16,Delivered,Tanvi
+ORD0429,2026-07-20,Orion Pharma,South,Keyboard,16,1500.56,24008.96,Delivered,Kiran
+ORD0430,2026-04-03,Vertex Telecom,East,Monitor,1,12466.52,12466.52,Shipped,Manish
+ORD0431,2026-10-19,Meridian Bank,South,Docking Station,10,7822.11,78221.1,Delivered,Sameer
+ORD0432,2026-05-31,BlueWave Logistics,North,Headset,19,3216.41,61111.79,Processing,Asha
+ORD0433,2026-05-25,Nimbus Cloud,South,Printer,6,8823.81,52942.86,Shipped,Tanvi
+ORD0434,2026-06-11,Meridian Bank,South,Docking Station,3,7753.94,23261.82,Delivered,Manish
+ORD0435,2026-07-23,Crest Education,West,Laptop,6,55695.47,334172.82,Delivered,Asha
+ORD0436,2026-06-30,Pioneer Textiles,West,Router,15,4365.16,65477.4,Delivered,Kiran
+ORD0437,2026-10-28,BlueWave Logistics,West,Headset,2,3348.2,6696.4,Processing,Sameer
+ORD0438,2026-07-06,Pioneer Textiles,West,Headset,5,3041.62,15208.1,Delivered,Asha
+ORD0439,2026-11-08,Lotus Hospitality,East,Monitor,11,11792.1,129713.1,Shipped,Manish
+ORD0440,2026-04-23,Apex Retail,West,Headset,11,3095.84,42770.46,Processing,Sameer
+ORD0441,2026-05-01,Zenith Auto,East,Docking Station,16,7865.87,125853.92,Delivered,Asha
+ORD0442,2026-06-14,Apex Retail,East,Keyboard,19,1523.11,28939.09,Processing,Tanvi
+ORD0443,2026-11-12,Meridian Bank,North,Headset,11,3090.14,33991.54,Delivered,Manish
+ORD0444,2026-05-20,Vertex Telecom,South,Docking Station,3,7393.38,22180.14,Processing,Tanvi
+ORD0445,2026-06-05,Orion Pharma,South,Printer,18,8688.07,156385.26,Shipped,Asha
+ORD0446,2026-04-03,Pioneer Textiles,South,Docking Station,-10,7613.73,76137.3,Delivered,Manish
+ORD0447,2026-11-17,Pioneer Textiles,East,Printer,9,8668.68,78018.12,Delivered,Tanvi
+ORD0448,2026-07-28,Vertex Telecom,West,Docking Station,12,7237.94,86855.28,Delivered,Manish
+ORD0449,2026-03-10,Orion Pharma,North,Monitor,4,11472.2,45888.8,Delivered,Manish
+ORD0450,2026-08-31,Pioneer Textiles,West,Keyboard,5,1560.43,7802.15,Delivered,Tanvi
+ORD0451,2026-03-11,Orion Pharma,South,Monitor,15,12578.8,188682.0,Shipped,Divya
+ORD0452,2026-11-08,BlueWave Logistics,West,Monitor,11,12347.78,135825.58,Delivered,Tanvi
+ORD0453,2026-05-13,Vertex Telecom,East,Router,12,4301.99,51623.88,Delivered,Asha
+ORD0454,2026-04-13,Orion Pharma,North,Keyboard,1,1464.35,1464.35,Delivered,Kiran
+ORD0455,2026-06-22,Nimbus Cloud,North,Keyboard,14,1521.41,21299.74,Processing,Kiran
+ORD0456,2026-09-13,Zenith Auto,South,Router,9,4704.42,42339.78,Delivered,Sameer
+ORD0457,2026-07-17,Meridian Bank,South,Laptop,16,57046.55,912744.8,Processing,Manish
+ORD0458,2026-08-06,Crest Education,South,Router,7,4535.65,31749.55,Delivered,Divya
+ORD0459,2026-06-22,Lotus Hospitality,West,Monitor,14,12436.76,174114.64,Delivered,Kiran
+ORD0460,2026-09-05,Pioneer Textiles,South,Laptop,5,57263.84,286319.2,Delivered,Kiran
+ORD0461,2026-06-01,Lotus Hospitality,East,Router,13,4315.6,56102.8,Delivered,Asha
+ORD0462,2026-11-14,Apex Retail,North,Printer,8,8731.24,69849.92,Processing,Manish
+ORD0463,2026-09-29,Crest Education,West,Monitor,19,11916.6,226415.4,Delivered,Sameer
+ORD0464,2026-03-17,Meridian Bank,East,Laptop,4,52912.55,211650.2,Delivered,Kiran
+ORD0465,2026-03-10,BlueWave Logistics,South,Monitor,18,11577.52,208395.36,Shipped,Asha
+ORD0466,2026-07-30,Crest Education,,Keyboard,7,1552.98,10870.86,Delivered,Tanvi
+ORD0467,2026-10-17,Apex Retail,North,Monitor,1,11717.58,11717.58,Processing,Asha
+ORD0468,2026-07-08,Apex Retail,South,Router,18,4703.37,84660.66,Delivered,Tanvi
+ORD0469,2026-06-05,Crest Education,East,Router,18,4401.96,79235.28,Delivered,Divya
+ORD0470,2026-05-09,Meridian Bank,East,Router,11,4518.0,49698.0,Shipped,Divya
+ORD0471,2026-11-19,Orion Pharma,South,Docking Station,5,7798.57,38992.85,Processing,Tanvi
+ORD0472,2026-09-23,BlueWave Logistics,West,Router,8,4646.5,37172.0,Delivered,Divya
+ORD0473,2026-04-09,Pioneer Textiles,,Headset,18,3143.8,56588.4,Shipped,Manish
+ORD0474,2026-03-26,Pioneer Textiles,South,Laptop,16,56354.14,901666.24,Processing,Manish
+ORD0475,2026-05-12,Sunrise Foods,West,Router,8,4646.25,37170.0,Shipped,Manish
+ORD0476,2026-06-10,BlueWave Logistics,North,Keyboard,20,1523.94,30478.8,Processing,Sameer
+ORD0477,2026-05-27,Pioneer Textiles,East,Keyboard,16,1553.66,24858.56,Processing,Kiran
+ORD0478,2026-05-19,Pioneer Textiles,North,Monitor,3,12512.79,37538.37,Processing,Kiran
+ORD0479,2026-08-25,Meridian Bank,East,Docking Station,12,7303.98,87647.76,Delivered,Tanvi
+ORD0480,31-02-2026,Vertex Telecom,West,Docking Station,2,7366.47,14732.94,Shipped,Kiran
+ORD0481,2026-05-19,Sunrise Foods,South,Headset,9,3160.05,28440.45,Shipped,Tanvi
+ORD0482,2026-04-07,Crest Education,West,Laptop,9,54425.52,489829.68,Shipped,Tanvi
+ORD0483,2026-09-06,Apex Retail,North,Router,6,4616.46,27698.76,Delivered,Divya
+ORD0484,2026-05-31,Vertex Telecom,South,Printer,8,9110.47,72883.76,Delivered,Manish
+ORD0485,2026-10-23,Harbor Energy,North,Monitor,1,12084.66,12084.66,Delivered,Tanvi
+ORD0486,2026-07-14,Orion Pharma,South,Printer,9,9375.23,84377.07,Shipped,Asha
+ORD0487,2026-08-10,Meridian Bank,East,Printer,16,9323.0,149168.0,Delivered,Manish
+ORD0488,2026-04-09,Vertex Telecom,South,Docking Station,12,7815.39,93784.68,Delivered,Tanvi
+ORD0489,2026-04-15,Lotus Hospitality,South,Docking Station,10,7852.34,78523.4,Delivered,Kiran
+ORD0490,2026-08-15,Crest Education,South,Router,19,4333.26,82331.94,Delivered,Tanvi
+ORD0491,2026-10-12,Nimbus Cloud,East,Monitor,11,12432.21,136754.31,Shipped,Manish
+ORD0492,2026-11-08,BlueWave Logistics,East,Router,16,4696.09,75137.44,Shipped,Tanvi
+ORD0493,2026-03-24,Meridian Bank,West,Docking Station,14,7436.17,104106.38,Shipped,Divya
+ORD0494,2026-11-17,Lotus Hospitality,North,Router,5,4505.31,22526.55,Delivered,Divya
+ORD0495,2026-06-24,Pioneer Textiles,South,Printer,2,9383.2,18766.4,Shipped,Divya
+ORD0496,2026-10-13,Harbor Energy,West,Laptop,3,53463.9,160391.7,Delivered,Divya
+ORD0497,2026-10-24,Lotus Hospitality,North,Laptop,7,55354.28,387479.96,Delivered,Divya
+ORD0498,2026-04-22,Harbor Energy,North,Docking Station,2,7537.78,15075.56,Shipped,Asha
+ORD0499,2026-08-16,Pioneer Textiles,West,Docking Station,5,7365.37,36826.85,Delivered,Manish
+ORD0500,2026-06-14,Vertex Telecom,South,Keyboard,17,1464.35,24893.95,Delivered,Manish
+ORD0131,2026-09-14,Vertex Telecom,East,Headset,15,3095.42,46431.3,Processing,Tanvi
+ORD0292,2026-08-02,Zenith Auto,North,Router,2,4685.39,9370.78,Delivered,Kiran
+ORD0038,2026-07-21,Harbor Energy,South,Keyboard,7,1468.94,10282.58,Delivered,Manish
+ORD0240,2026-05-30,Vertex Telecom,South,Docking Station,7,7338.11,51366.77,Processing,Asha
+ORD0192,2026-08-09,Zenith Auto,South,Laptop,5,52788.24,263941.2,Delivered,Divya
+ORD0421,2026-08-27,Sunrise Foods,East,Printer,20,8589.29,171785.8,Delivered,Manish
+ORD0324,2026-05-25,Meridian Bank,North,Headset,5,3173.36,15866.8,Processing,Manish
+ORD0028,2026-03-09,Sunrise Foods,North,Docking Station,8,7524.44,60195.52,Processing,Kiran
